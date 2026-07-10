@@ -1,4 +1,5 @@
 import { useRef } from "react";
+import { asset } from "../../utils/asset.js";
 
 const TWO_TURNS = Math.PI * 4;
 
@@ -98,7 +99,7 @@ export default function SteelBall({ onSpin }) {
       <span className="steel-ball-idle block h-full w-full overflow-hidden rounded-full border-2 border-ink/70 shadow-[0_2px_12px_rgba(0,0,0,.65)]">
         <span ref={rotRef} className="block h-full w-full will-change-transform">
           <img
-            src="/ball.jpg"
+            src={asset("ball.jpg")}
             alt=""
             draggable="false"
             className="h-full w-full scale-[1.18] rounded-full object-cover"

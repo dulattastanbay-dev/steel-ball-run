@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { asset } from "../../utils/asset.js";
 
 /**
  * Optional painted backdrop for the hero. Drop an image at /public/banner.jpg
@@ -31,7 +32,7 @@ export default function HeroArtBackdrop({ onStatusChange }) {
     <div aria-hidden="true" className="absolute inset-0 z-0 overflow-hidden">
       <img
         ref={imgRef}
-        src="/banner.jpg"
+        src={asset("banner.jpg")}
         alt=""
         draggable="false"
         onLoad={() => set("ok")}

@@ -1,33 +1,34 @@
 import { useRef } from "react";
 import TornDivider from "../fx/TornDivider.jsx";
+import { asset } from "../../utils/asset.js";
 
 const CONTENDERS = [
   {
     name: "GYRO ZEPPELI",
     epithet: "Rider of the Spin",
     flavor: "Executioner of the Kingdom of Naples. Smiles with gold.",
-    img: "/gyro.jpg",
+    img: "gyro.jpg",
     pos: "50% 16%",
   },
   {
     name: "JOHNNY JOESTAR",
     epithet: "The Crippled Genius",
     flavor: "The jockey who stood up — and traced the Golden Rectangle.",
-    img: "/johnny.jpg",
+    img: "johnny.jpg",
     pos: "50% 30%",
   },
   {
     name: "DIEGO BRANDO",
     epithet: "The Fastest in Britain",
     flavor: "Something scaly rides with him.",
-    img: "/diego.jpg",
+    img: "diego.jpg",
     pos: "50% 10%",
   },
   {
     name: "FUNNY VALENTINE",
     epithet: "The Patriot",
     flavor: "He who takes the napkin first.",
-    img: "/valentine.png",
+    img: "valentine.png",
     pos: "50% 30%",
   },
 ];
@@ -74,7 +75,7 @@ function TiltCard({ children }) {
 function Menacing({ className, style }) {
   return (
     <img
-      src="/bizzare.jpg"
+      src={asset("bizzare.jpg")}
       alt=""
       aria-hidden="true"
       draggable="false"
@@ -108,7 +109,7 @@ export default function Contenders() {
                 <div className="relative mt-3 aspect-[2/3] overflow-hidden border-2 border-sepia-800 bg-parchment-dark">
                   {c.img ? (
                     <img
-                      src={c.img}
+                      src={asset(c.img)}
                       alt={c.name}
                       loading="lazy"
                       draggable="false"
