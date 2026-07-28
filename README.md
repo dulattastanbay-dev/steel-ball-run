@@ -3,7 +3,7 @@
 A fan-made landing page for JoJo's Bizarre Adventure Part 7: *Steel Ball Run*.
 1890s Western grit meets Araki's bizarre energy.
 Yet only 4 Jojo characters on it. 
-
+Two main vilians and two main heroes.
 ## Stack
 
 - **Vite + React 19**
